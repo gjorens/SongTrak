@@ -123,7 +123,7 @@ body.managing #mgr{display:grid}body.managing .bar,body.managing .chart,body.man
 .krow.capo select{width:8em}
 
 /* ---- skin: stage-light look ---- */
-.mg-lists>.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mg-lists>.row .btn{width:100%;min-height:calc(40px*var(--ui,1));padding:8px 6px;text-align:center;display:flex;align-items:center;justify-content:center;white-space:nowrap}.mg-lists>.row .btn:last-child{grid-column:1/-1;color:#c0392b;border-color:color-mix(in srgb,#c0392b 45%,var(--line))}
+.mg-lists>.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mg-lists>.row .btn{width:100%;min-height:calc(40px*var(--ui,1));padding:8px 6px;text-align:center;display:flex;align-items:center;justify-content:center;white-space:nowrap}.mg-lists>.row .btn:last-child{color:#c0392b;border-color:color-mix(in srgb,#c0392b 45%,var(--line))}
 .mg-l{background:var(--setbg)}.mg-lists{border-top:4px solid var(--chordc)}.mg-l.on{box-shadow:inset 4px 0 0 var(--chordc)}
 body{background:radial-gradient(1000px 480px at 88% -8%,var(--glow),transparent 62%),radial-gradient(700px 420px at -5% 105%,rgba(207,79,8,.07),transparent 60%),var(--bg);background-attachment:fixed}
 
@@ -706,7 +706,7 @@ body.dr.tabs-collapsed:not(.playing) .app{padding-right:var(--g)}
 <symbol id="i-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></symbol>
 <symbol id="i-folder" viewBox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" /></symbol><symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></symbol><symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7" /> <path d="M12 19V5" /></symbol><symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol><symbol id="i-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3" /> <path d="M21 8V5a2 2 0 0 0-2-2h-3" /> <path d="M3 16v3a2 2 0 0 0 2 2h3" /> <path d="M16 21h3a2 2 0 0 0 2-2v-3" /></symbol><symbol id="i-circle-question-mark" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /> <path d="M9 9.5a3 2.5 0 016 0c0 2-2 2-3 3.5" /> <path d="M12 17h.01" /></symbol><symbol id="i-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /> <circle cx="12" cy="12" r="3" /></symbol><symbol id="i-list-music" viewBox="0 0 24 24"><path d="M16 5H3" /> <path d="M11 12H3" /> <path d="M11 19H3" /> <path d="M21 16V5" /> <circle cx="18" cy="16" r="3" /></symbol><symbol id="i-undo-2" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5" /> <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" /></symbol><symbol id="i-redo-2" viewBox="0 0 24 24"><path d="m15 14 5-5-5-5" /> <path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol></defs></svg><div class="fbanner" id="fbanner" role="status" hidden><span id="fbtxt"></span><button class="btn main" id="fbsave" type="button">Back up now</button></div><div id="fbtop"></div><div class="app">
 <aside><div id="lsplit" role="separator" aria-orientation="vertical" aria-label="Drag to change the width of the left panel. Double tap to reset." title="Drag to resize. Double tap to reset."></div>
- <h1><svg viewBox="0 0 512 512" width="30" height="30" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a4f"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ffb52e"/></linearGradient></defs><rect width="512" height="512" rx="104" fill="url(#lg1)"/><g transform="translate(256 256) scale(1.1) translate(-285 -262)" stroke-linejoin="round" stroke-width="16"><path d="M457.5 153.3 453.0 148.1C438.8 172.2 437.1 174.0 424.7 174.0L402.9 173.3L335.0 170.5C274.6 170.5 229.8 203.3 229.8 247.5C229.8 258.5 232.2 268.2 238.4 280.2L264.3 263.3C257.7 246.4 256.3 241.2 256.3 231.6C256.3 212.3 265.3 197.4 282.2 189.5C290.8 185.4 303.6 183.6 321.9 183.6C329.1 183.6 336.0 184.0 353.3 185.4L325.3 297.8C312.9 348.5 306.4 357.2 277.0 358.5L264.9 372.0C348.1 372.0 353.3 371.3 381.2 355.8L381.9 353.0C366.7 355.1 344.6 356.5 326.0 356.5L310.1 355.8C336.7 333.4 345.3 320.9 351.2 294.7L378.1 186.7C423.3 190.5 423.6 190.5 430.5 190.5C446.8 190.5 449.2 187.4 457.5 153.3Z" fill="#fff4de" stroke="#fff4de"/><path d="M278.5 312.1C278.5 296.8 272.5 288.9 244.8 267.1C217.4 245.8 212.9 239.4 212.9 223.2C212.9 198.9 231.2 177.9 253.4 177.9C269.1 177.9 274.8 184.6 278.9 208.6L303.6 191.0C301.4 170.4 290.1 160.2 270.2 160.2C231.6 160.2 187.8 203.0 187.8 240.1C187.8 257.0 195.6 269.4 217.4 286.2C242.9 306.5 249.6 316.6 249.6 333.9C249.6 363.1 221.5 389.0 188.9 389.0C172.8 389.0 156.2 381.9 146.1 370.6C138.2 362.0 135.2 354.1 132.2 337.6L126.2 341.8L109.8 380.8C122.9 398.4 140.5 406.6 164.9 406.6C222.2 406.6 278.5 359.8 278.5 312.1Z" fill="#10263a" stroke="#10263a" opacity=".9"/></g></svg>SongTrak<small class="ver" id="ver" title="App version">v3.326 · 11 Dec e1</small></h1>
+ <h1><svg viewBox="0 0 512 512" width="30" height="30" aria-hidden="true"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5a4f"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ffb52e"/></linearGradient></defs><rect width="512" height="512" rx="104" fill="url(#lg1)"/><g transform="translate(256 256) scale(1.1) translate(-285 -262)" stroke-linejoin="round" stroke-width="16"><path d="M457.5 153.3 453.0 148.1C438.8 172.2 437.1 174.0 424.7 174.0L402.9 173.3L335.0 170.5C274.6 170.5 229.8 203.3 229.8 247.5C229.8 258.5 232.2 268.2 238.4 280.2L264.3 263.3C257.7 246.4 256.3 241.2 256.3 231.6C256.3 212.3 265.3 197.4 282.2 189.5C290.8 185.4 303.6 183.6 321.9 183.6C329.1 183.6 336.0 184.0 353.3 185.4L325.3 297.8C312.9 348.5 306.4 357.2 277.0 358.5L264.9 372.0C348.1 372.0 353.3 371.3 381.2 355.8L381.9 353.0C366.7 355.1 344.6 356.5 326.0 356.5L310.1 355.8C336.7 333.4 345.3 320.9 351.2 294.7L378.1 186.7C423.3 190.5 423.6 190.5 430.5 190.5C446.8 190.5 449.2 187.4 457.5 153.3Z" fill="#fff4de" stroke="#fff4de"/><path d="M278.5 312.1C278.5 296.8 272.5 288.9 244.8 267.1C217.4 245.8 212.9 239.4 212.9 223.2C212.9 198.9 231.2 177.9 253.4 177.9C269.1 177.9 274.8 184.6 278.9 208.6L303.6 191.0C301.4 170.4 290.1 160.2 270.2 160.2C231.6 160.2 187.8 203.0 187.8 240.1C187.8 257.0 195.6 269.4 217.4 286.2C242.9 306.5 249.6 316.6 249.6 333.9C249.6 363.1 221.5 389.0 188.9 389.0C172.8 389.0 156.2 381.9 146.1 370.6C138.2 362.0 135.2 354.1 132.2 337.6L126.2 341.8L109.8 380.8C122.9 398.4 140.5 406.6 164.9 406.6C222.2 406.6 278.5 359.8 278.5 312.1Z" fill="#10263a" stroke="#10263a" opacity=".9"/></g></svg>SongTrak<small class="ver" id="ver" title="App version">v3.327 · 14 Dec e1</small></h1>
 <div id="edside" class="ed">
   <div class="edtop"><fieldset class="edfile"><legend>File</legend><button class="btn" type="button" id="efind" aria-haspopup="menu"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg> Search the web for chords <svg class="ic" aria-hidden="true"><use href="#i-chevron-down"/></svg></button><span class="grow"></span><button class="btn main" id="save" type="button"><svg class="ic" aria-hidden="true"><use href="#i-save"/></svg> Save</button><button class="btn main" id="saveplay" type="button"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg> Save &amp; Play</button><button class="btn" id="cancel" type="button"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg> Cancel</button><button class="btn" id="del" type="button"><svg class="ic" aria-hidden="true"><use href="#i-trash"/></svg> Delete song</button></fieldset></div><p class="status" id="efmsg"></p>
   <fieldset class="slbox" id="ytbox"><legend>YouTube link</legend><div class="ytrow"><button class="btn" id="eytf" type="button">Find on YouTube Music</button><button class="btn" id="eytp" type="button">Paste</button><button class="btn" id="eytc" type="button">Clear</button></div><input id="eyt" type="text" inputmode="url" placeholder="Paste a YouTube or YouTube Music link" aria-label="YouTube link" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false"><p class="status" id="eytm"></p></fieldset>
@@ -742,7 +742,7 @@ body.dr.tabs-collapsed:not(.playing) .app{padding-right:var(--g)}
 <main>
  <div id="mgtop"><span>Manage setlists</span><button id="mgdone" type="button" aria-label="Exit Manage setlists and return to the song list">✕ Exit</button></div>
  <div id="mgr">
-  <section class="mg-col mg-lists purple"><h3>Setlists</h3><div class="mg-scroll" id="mgL"></div><div class="row"><button class="btn" id="mgnew">New</button><button class="btn" id="mgcopy">Copy</button><button class="btn" id="mgshare" aria-haspopup="menu">Share ▾</button><button class="btn" id="mgren">Rename</button><button class="btn" id="mgdel">Delete</button></div></section>
+  <section class="mg-col mg-lists purple"><h3>Setlists</h3><div class="mg-scroll" id="mgL"></div><div class="row"><button class="btn" id="mgnew">New</button><button class="btn" id="mgnext" disabled>Next week</button><button class="btn" id="mgcopy">Copy</button><button class="btn" id="mgshare" aria-haspopup="menu">Share ▾</button><button class="btn" id="mgren">Rename</button><button class="btn" id="mgdel">Delete</button></div></section>
   <section class="mg-col blue"><h3 id="mgInT">In this setlist</h3><div class="mg-scroll" id="mgIn" data-drop="in"></div></section>
   <section class="mg-col green"><h3>Not in this setlist</h3><input type="search" id="mgq" placeholder="Search songs" aria-label="Search songs not in this setlist"><div class="frow"><select id="mgs" aria-label="Filter by style"></select><select id="mgm" aria-label="Filter by mood"></select><select id="mgk" aria-label="Filter by keyword"></select><button class="btn" id="mgclr" hidden title="Clear filters" aria-label="Clear filters">✕</button></div><div class="mgw"><div class="mg-scroll" id="mgOut" data-drop="out"></div><div id="mgrail" aria-label="Jump to letter"></div></div></section>
  </div>
@@ -1049,6 +1049,13 @@ body.dr.tabs-collapsed:not(.playing) .app{padding-right:var(--g)}
 
 </div></details>
 <details class="htop"><summary>Setlists</summary><div class="htb">
+<h5>Dated setlists</h5>
+<ul>
+<li>Start a setlist's name with a date as <b>yy-mm-dd</b> (for example <b>26-12-16 McGrady's</b>). Dated setlists come first, newest first, then the others from A to Z. The same order is used everywhere setlists are listed.</li>
+<li><b>Next week</b> (in Manage, beside New) is available when the selected setlist has a dated name. It adds 7 days to the date, lets you change the name, then asks <b>Copy songs?</b>: <b>Copy the songs</b> or <b>Empty setlist</b>. Cancel at either question creates nothing.</li>
+<li>One month after its date, a setlist moves to an <b>Archived</b> folder. Nothing is deleted or changed. The folder is closed until you tap it (<b>▸ Archived</b>), and SongTrak remembers whether you left it open.</li>
+<li>You find the Archived folder in Manage, in the Songs / Setlists menu, in the Add to setlist drop-down and in the editor's Setlists list. The Setlists tab itself does not show archived setlists.</li>
+</ul>
 <h5>Making and editing</h5>
 <ul>
 <li>Add a song to a setlist from the <b>Add to setlist</b> drop-down in the song view: tick the setlists it belongs to. <b>+ New setlist</b> at the top of the drop-down makes a new setlist and puts the open song in it.</li>
@@ -2211,7 +2218,7 @@ var SRK="songtrak-srchbody",bodyMap=new WeakMap();
 function srchBody(){try{return localStorage.getItem(SRK)=="1"}catch(e){return false}}
 function bodyTxt(s){var m=bodyMap.get(s),b=s.body||"";if(m&&m.b===b)return m.t;var t=b.replace(/\{[^}]*\}/g," ").replace(/\[[^\]]*\]/g,"").replace(/\s+/g," ");bodyMap.set(s,{b:b,t:t});return t}
 function renderList(){fillFacets();var q=$("q").value.toLowerCase(),h="",arr=inSL()&&$("sort").value=="set"&&sdir=="asc"&&!($("q").value||$("fst").value||$("fmd").value||$("fkw").value||$("fsr").value);seenL={};var scols=starCols();
- if(slList()){var sf=$("sort").value,lr=lists.filter(function(l){return String(l.name).toLowerCase().indexOf(q)>-1}).sort(function(a,b){if(sf=="added")return lCreated(a)-lCreated(b)||(sk(a.name)<sk(b.name)?-1:1);return sk(a.name)<sk(b.name)?-1:sk(a.name)>sk(b.name)?1:0});if(sdir=="desc")lr.reverse();lr.forEach(function(l){var lt=sk(l.name).trim().charAt(0).toUpperCase();if(!/[A-Z]/.test(lt))lt="#";var da=seenL[lt]?"":' data-l="'+lt+'"';seenL[lt]=1;h+='<button class="song sl-row'+(curSL&&curSL.id==l.id?" on":"")+'" data-sl="'+esc(l.id)+'"'+da+">"+esc(l.name)+"<small>"+l.ids.length+(l.ids.length==1?" song":" songs")+(lCreated(l)?" · created "+esc(fmtD(lCreated(l))):"")+"</small></button>"});if(!h)h='<p class="empty">'+(lists.length?"No setlists match.":"No setlists yet. Choose New.")+"</p>"}
+ if(slList()){var sf=$("sort").value,lr=lists.filter(function(l){return String(l.name).toLowerCase().indexOf(q)>-1&&!isArch(l)}).sort(function(a,b){if(sf=="added")return lCreated(a)-lCreated(b)||(sk(a.name)<sk(b.name)?-1:1);return mgCmp(a,b)});if(sdir=="desc")lr.reverse();lr.forEach(function(l){var lt=sk(l.name).trim().charAt(0).toUpperCase();if(!/[A-Z]/.test(lt))lt="#";var da=seenL[lt]?"":' data-l="'+lt+'"';seenL[lt]=1;h+='<button class="song sl-row'+(curSL&&curSL.id==l.id?" on":"")+'" data-sl="'+esc(l.id)+'"'+da+">"+esc(l.name)+"<small>"+l.ids.length+(l.ids.length==1?" song":" songs")+(lCreated(l)?" · created "+esc(fmtD(lCreated(l))):"")+"</small></button>"});if(!h)h='<p class="empty">'+(lists.length?"No setlists match.":"No setlists yet. Choose New.")+"</p>"}
  else if(tab=="S"||inSL()){var lastG=null;sorted().filter(function(s){return(s.title+" "+s.artist+" "+(s.style||"")+" "+(s.mood||"")+" "+(s.tags||[]).join(" ")+(srchBody()&&q?" "+bodyTxt(s):"")).toLowerCase().indexOf(q.replace(/\s+/g," ").trim())>-1&&metaOK(s,$("fst").value,$("fmd").value,$("fkw").value,$("fsr").value)&&(!dupSet||!selOn||dupSet[s.id])}).forEach(function(s){var ix=curSL&&inSL()?curSL.ids.indexOf(s.id):-1,byA=$("sort").value=="artist",lt=(byA?sk(s.artist||"Unknown artist"):sk(s.title)).trim().charAt(0).toUpperCase();if(!/[A-Z]/.test(lt))lt="#";var da=seenL[lt]?"":' data-l="'+lt+'"';seenL[lt]=1;
  var gk=byA?(s.artist||"Unknown artist"):($("sort").value=="added"?(addedOf(s)?fmtD(addedOf(s)):"No date"):null);
  if(gk!==null&&String(gk).toLowerCase()!==lastG){lastG=String(gk).toLowerCase();h+='<div class="grp"'+(byA?da:"")+'>'+esc(gk)+"</div>";if(byA)da=""}
@@ -2225,6 +2232,14 @@ function renderList(){fillFacets();var q=$("q").value.toLowerCase(),h="",arr=inS
  var a='<option value="">Add to setlist…</option>';lists.forEach(function(l){a+='<option value="'+l.id+'">'+esc(l.name)+"</option>"});$("addsl").innerHTML=a;
  $("slnav").hidden=!cur;$("hb").disabled=hp<=0;$("hf").disabled=hp>=hist.length-1}
 var vdirty=null;
+/* v3.327 dated setlists: order, Next week, Archived folder */
+function lDate(l){var m=String(l&&l.name!==undefined?l.name:l).match(/^(\d{2})-(\d{2})-(\d{2})(?!\d)/);if(!m)return null;var y=+m[1],mo=+m[2],d=+m[3],t=new Date(Date.UTC(2000+y,mo-1,d));if(mo<1||mo>12||t.getUTCMonth()!=mo-1||t.getUTCDate()!=d)return null;return y*10000+mo*100+d}
+function mgCmp(a,b){var x=lDate(a),y=lDate(b);if(x!==null&&y!==null)return y-x||(sk(a.name)<sk(b.name)?-1:sk(a.name)>sk(b.name)?1:0);if(x!==null)return -1;if(y!==null)return 1;var p=sk(a.name),q=sk(b.name);return p<q?-1:p>q?1:0}
+function isArch(l){var n=lDate(l);if(n===null)return false;var y=2000+Math.floor(n/10000),mo=Math.floor(n/100)%100,d=n%100,e=new Date(y,mo,d),t=new Date();t.setHours(0,0,0,0);return t>=e}
+function wkName(name){var n=lDate({name:name});if(n===null)return null;var d=new Date(Date.UTC(2000+Math.floor(n/10000),Math.floor(n/100)%100-1,n%100+7));function z(v){return(v<10?"0":"")+v}return z(d.getUTCFullYear()-2000)+"-"+z(d.getUTCMonth()+1)+"-"+z(d.getUTCDate())+String(name).slice(8)}
+var archOpen=false;try{archOpen=localStorage.getItem("songtrak-archopen")=="1"}catch(e){}
+function setArch(v){archOpen=!!v;try{localStorage.setItem("songtrak-archopen",archOpen?"1":"0")}catch(e){}}
+function archBtn(n,cls,extra){return'<button type="button" class="'+cls+'"'+(extra||"")+'>'+(archOpen?"\u25be":"\u25b8")+" Archived ("+n+")</button>"}
 function lCreated(l){if(l.created)return l.created;var m=String(l.id||"").match(/^l(\d{13})/);return m?+m[1]:0}
 function semiTxt(k){if(!cur.key||!k)return"no key set";var x=((+keyParse(k).c.slice(1)-+keyParse(cur.key).c.slice(1))%12+12)%12;if(x>6)x-=12;return x?(x>0?"+":"\u2212")+Math.abs(x)+(Math.abs(x)==1?" semitone":" semitones"):"original"}
 function vTouch(){if(!vdirty)vdirty={id:cur.id,orig:JSON.stringify(cur)}}
@@ -3452,11 +3467,12 @@ $("aplay").onclick=melPlay;$("atp").oninput=function(){tempoChanged(this.value)}
 $("astr").onchange=$("amc").onchange=function(){if(actx){melStop();melPlay()}};
 
 /* ---- edit-mode setlist checkboxes ---- */
-function buildSL(n){var h="";lists.slice().sort(function(a,b){return b.ids.length-a.ids.length||String(a.name).localeCompare(String(b.name),undefined,{sensitivity:"base",numeric:true})}).forEach(function(l){var on=n?(tab=="L"&&slOpen&&curSL&&curSL.id==l.id):(cur&&l.ids.indexOf(cur.id)>-1);h+='<label><input type="checkbox" data-l="'+esc(l.id)+'"'+(on?" checked":"")+"> "+esc(l.name)+" <small class=\"slc\">("+l.ids.length+")</small></label>"});
+function buildSL(n){var h="",hr="",srt=lists.slice().sort(mgCmp),nA=srt.filter(isArch).length;srt.forEach(function(l){var on=n?(tab=="L"&&slOpen&&curSL&&curSL.id==l.id):(cur&&l.ids.indexOf(cur.id)>-1);var lb='<label><input type="checkbox" data-l="'+esc(l.id)+'"'+(on?" checked":"")+"> "+esc(l.name)+" <small class=\"slc\">("+l.ids.length+")</small></label>";if(isArch(l))hr+=lb;else h+=lb});
+ if(nA)h+=archBtn(nA,"esl-arch")+'<div id="eslarch"'+(archOpen?"":" hidden")+">"+hr+"</div>";
  $("esl").innerHTML=h||'<span class="status">No setlists yet. Create one on the Setlists tab, then tick it here.</span>'}
 var _oe2=openEd;openEd=function(n){_oe2(n);buildSL(n);eslSum()};
 function eslSum(){var c=document.querySelectorAll("#esl input:checked"),n=[].map.call(c,function(x){return x.parentNode.textContent.replace(/\s*\(\d+\)\s*$/,"").trim()});$("eslsum").textContent=n.length?"Setlists: "+(n.length>2?n.length+" chosen":n.join(", ")):"Choose setlists"}
-$("esl").addEventListener("change",eslSum);
+$("esl").addEventListener("change",eslSum);$("esl").addEventListener("click",function(e){var b=e.target.closest(".esl-arch");if(!b)return;e.preventDefault();setArch(!archOpen);var a=$("eslarch");if(a)a.hidden=!archOpen;b.textContent=(archOpen?"\u25be":"\u25b8")+b.textContent.slice(1)});
 $("eslnew").onclick=async function(){var n=await ask("New setlist",{input:"",ok:"Create"});if(!n||!n.trim())return;var on=[].map.call(document.querySelectorAll("#esl input:checked"),function(c){return c.dataset.l}),l={id:"l"+Date.now(),name:n.trim(),ids:[]};lists.push(l);save();buildSL(false);on.push(l.id);[].forEach.call(document.querySelectorAll("#esl input"),function(c){c.checked=on.indexOf(c.dataset.l)>-1});$("esld").open=true;eslSum()};
 function applySL(id){lists.forEach(function(l){var cb=document.querySelector('#esl input[data-l="'+l.id+'"]');if(!cb)return;var has=l.ids.indexOf(id)>-1;if(cb.checked&&!has)l.ids.push(id);else if(!cb.checked&&has)l.ids=l.ids.filter(function(x){return x!=id})})}
 
@@ -3466,7 +3482,8 @@ function setMgr(on){mgrOn=on;document.body.classList.toggle("managing",on);if(wi
 function mgStars(s){var t=s.stars||"";if(!t)return"";return'<span class="mgst" aria-hidden="true">'+SK.filter(function(k){return t.indexOf(k[0])>-1}).map(function(k){return'<i style="color:'+k[2]+';font-style:normal">\u2605</i>'}).join("")+"</span>"}
 function mgItem(s,zone,n,lt){var inn=zone=="in";return'<div class="mg-item '+zone+(mgSel==s.id?" msel":"")+'" data-id="'+esc(s.id)+'" data-zone="'+zone+'"'+(lt?' data-l="'+lt+'"':"")+'>'+(inn?'<span class="gh" aria-hidden="true">☰</span>':"")+'<span class="mt">'+(n?n+". ":"")+esc(s.title)+"<small>"+esc(s.artist||"")+'</small></span>'+mgStars(s)+(inn?'<button class="mgb" data-act="up" aria-label="Move up"'+(n<2?" disabled":"")+'>▲</button><button class="mgb" data-act="dn" aria-label="Move down"'+(curSL&&n>=curSL.ids.length?" disabled":"")+'>▼</button>':"")+(inn?"":'<button class="mgb" data-act="add" aria-label="Add to setlist">+</button>')+"</div>"}
 function renderMgr(){if(!curSL||lists.indexOf(curSL)<0)curSL=lists[0]||null;var h="";
- lists.slice().sort(function(a,b){var x=a.name.toLowerCase(),y=b.name.toLowerCase();return x<y?-1:x>y?1:0}).forEach(function(l){var n=l.ids.filter(function(id){return byId(id)}).length;h+='<div class="mg-l'+(curSL&&curSL.id==l.id?" on":"")+'" data-drop="list" data-lid="'+esc(l.id)+'" role="button" tabindex="0">'+esc(l.name)+"<small>"+n+(n==1?" song":" songs")+(lCreated(l)?" \u00b7 created "+esc(fmtD(lCreated(l))):"")+"</small></div>"});
+ function mgRow(l){var n=l.ids.filter(function(id){return byId(id)}).length;return'<div class="mg-l'+(curSL&&curSL.id==l.id?" on":"")+'" data-drop="list" data-lid="'+esc(l.id)+'" role="button" tabindex="0">'+esc(l.name)+"<small>"+n+(n==1?" song":" songs")+(lCreated(l)?" \u00b7 created "+esc(fmtD(lCreated(l))):"")+"</small></div>"}
+ var lsA=lists.slice().sort(mgCmp),lsAc=lsA.filter(function(l){return!isArch(l)}),lsAr=lsA.filter(isArch);lsAc.forEach(function(l){h+=mgRow(l)});if(lsAr.length){h+=archBtn(lsAr.length,"mg-arch");if(archOpen)lsAr.forEach(function(l){h+=mgRow(l)})}$("mgnext").disabled=!(curSL&&wkName(curSL.name));
  $("mgL").innerHTML=h||'<p class="empty">No setlists yet. Choose New.</p>';(function(){var c=$("mgL"),on=c.querySelector(".mg-l.on");if(!on)return;var r=on.getBoundingClientRect(),cr=c.getBoundingClientRect();c.scrollTop+=(r.top-cr.top)-(cr.height-r.height)/2})();
  if(!curSL){$("mgIn").innerHTML='<p class="empty">Create a setlist, then drag songs into it.</p>';$("mgOut").innerHTML="";$("mgInT").textContent="In this setlist";return}
  $("mgInT").textContent="In \u201c"+curSL.name+"\u201d";h="";var inn={};
@@ -3517,7 +3534,7 @@ mgI.addEventListener("pointerup",sxEnd);mgI.addEventListener("pointercancel",sxE
  function end(e){if(!s||e.pointerId!=s.id)return;var b=s.el,dx=e.clientX-s.x,on=s.on;s=null;if(!on)return;sx.sup=Date.now();b.style.transition="";b.style.transform="";
   if(e.type!="pointercancel"&&dx<=-40&&curSL){var id=b.dataset.id;if(curSL.ids.indexOf(id)<0){curSL.ids.push(id);save();renderList()}}}
  o.addEventListener("pointerup",end);o.addEventListener("pointercancel",end)})();
-$("mgr").addEventListener("click",async function(e){var dl=e.target.closest(".swdel");if(dl&&curSL){var it0=dl.parentNode,id0=it0.dataset.id,s0=byId(id0),ix=curSL.ids.indexOf(id0);sxClose();if(s0&&ix>-1){curSL.ids.splice(ix,1);save();renderList();showUndoSL({l:curSL.id,id:id0,i:ix,t:s0.title,n:curSL.name})}return}
+$("mgr").addEventListener("click",async function(e){if(e.target.closest(".mg-arch")){setArch(!archOpen);renderMgr();return}var dl=e.target.closest(".swdel");if(dl&&curSL){var it0=dl.parentNode,id0=it0.dataset.id,s0=byId(id0),ix=curSL.ids.indexOf(id0);sxClose();if(s0&&ix>-1){curSL.ids.splice(ix,1);save();renderList();showUndoSL({l:curSL.id,id:id0,i:ix,t:s0.title,n:curSL.name})}return}
  if(Date.now()-sx.sup<400){e.stopPropagation();return}
  if(sx.open&&e.target.closest(".mg-item")===sx.open){sxClose();return}
  if(mgSup)return;var b=e.target.closest(".mgb"),it=e.target.closest(".mg-item"),l=e.target.closest(".mg-l");
@@ -3530,6 +3547,10 @@ $("mgq").oninput=renderMgr;$("mgs").onchange=$("mgm").onchange=$("mgk").onchange
 $("mgnew").onclick=function(){$("slnew").click()};$("mgren").onclick=function(){$("slren").click()};$("mgdel").onclick=function(){$("sldel").click()};
 
 function suggestName(name){var base=String(name).replace(/\.v\d+$/i,"").trim()||"Setlist",used={};lists.forEach(function(l){used[l.name.toLowerCase()]=1});var n=1;while(used[(base+".v"+n).toLowerCase()])n++;return base+".v"+n}
+$("mgnext").onclick=async function(){if(!curSL)return;var ids=curSL.ids.slice(),nn=wkName(curSL.name);if(!nn)return;
+ var n=await ask("Next week\u2019s setlist",{input:nn,ok:"Create"});if(!n||!n.trim())return;
+ var cp=await chooseDlg("Copy songs?",[{label:"Copy the songs",v:"copy"},{label:"Empty setlist",v:"empty"}],"\u201c"+n.trim()+"\u201d will be created.");if(cp!="copy"&&cp!="empty")return;
+ var c={id:"l"+Date.now(),name:n.trim(),ids:cp=="copy"?ids:[]};lists.push(c);curSL=c;save();renderList()};
 $("mgcopy").onclick=async function(){if(!curSL)return;var n=await ask("Copy setlist \u201c"+curSL.name+"\u201d",{input:suggestName(curSL.name),ok:"Copy"});if(!n||!n.trim())return;
  var c={id:"l"+Date.now(),name:n.trim(),ids:curSL.ids.slice()};lists.push(c);curSL=c;save();renderList()};
 
@@ -3702,14 +3723,16 @@ window.addEventListener("beforeunload",function(e){if(vdirty){e.preventDefault()
 
 function updTS(){var b=$("tS");b.innerHTML="Songs "+ic("chevron-down")}
 function closeSM(){$("smenu").hidden=true;$("tS").setAttribute("aria-expanded","false")}
+function buildSM(){var m=$("smenu"),top=m.scrollTop,h='<button role="menuitem" data-a="all" class="'+((tab=="S"||mgrOn)?"on":"")+'">All Songs</button>';
+ var ls=lists.slice().sort(mgCmp),ac=ls.filter(function(l){return!isArch(l)}),ar=ls.filter(isArch);
+ function mb(l){return'<button role="menuitem" data-a="'+esc(l.id)+'" class="'+(tab=="L"&&!mgrOn&&curSL&&curSL.id==l.id?"on":"")+'">'+esc(l.name)+"</button>"}
+ if(ls.length){h+="<hr><div class='hd'>Setlists</div>";ac.forEach(function(l){h+=mb(l)});if(ar.length){h+=archBtn(ar.length,"sm-arch",' role="menuitem" data-a="__arch"');if(archOpen)ar.forEach(function(l){h+=mb(l)})}}
+ else h+="<hr><div class='hd'>No setlists yet</div>";
+ m.innerHTML=h;m.scrollTop=top}
 $("tS").onclick=async function(e){e.stopPropagation();var m=$("smenu");if(!m.hidden){closeSM();return}
  if(tab!="S"||mgrOn){if(!await leaveOk())return;tab="S";slOpen=false;setMgr(false);renderList();return}
- var h='<button role="menuitem" data-a="all" class="'+((tab=="S"||mgrOn)?"on":"")+'">All Songs</button>';
- var ls=lists.slice().sort(function(a,b){return a.name.toLowerCase()<b.name.toLowerCase()?-1:a.name.toLowerCase()>b.name.toLowerCase()?1:0});
- if(ls.length){h+="<hr><div class='hd'>Setlists</div>";ls.forEach(function(l){h+='<button role="menuitem" data-a="'+esc(l.id)+'" class="'+(tab=="L"&&!mgrOn&&curSL&&curSL.id==l.id?"on":"")+'">'+esc(l.name)+"</button>"})}
- else h+="<hr><div class='hd'>No setlists yet</div>";
- m.innerHTML=h;m.hidden=false;placeM(m,this);this.setAttribute("aria-expanded","true");var f=m.querySelector("button.on")||m.querySelector("button");if(f)f.focus()};
-$("smenu").onclick=async function(e){var b=e.target.closest("button");if(!b)return;var a=b.dataset.a;closeSM();if(!await leaveOk())return;
+ buildSM();m.hidden=false;placeM(m,this);this.setAttribute("aria-expanded","true");var f=m.querySelector("button.on")||m.querySelector("button");if(f)f.focus()};
+$("smenu").onclick=async function(e){var b=e.target.closest("button");if(!b)return;var a=b.dataset.a;if(a=="__arch"){e.stopPropagation();setArch(!archOpen);buildSM();return}closeSM();if(!await leaveOk())return;
  if(a=="all"){tab="S"}else{var l=lists.filter(function(x){return x.id==a})[0];if(!l)return;curSL=l;tab="L";slOpen=true;if($("sort").value!="set")prevSort=$("sort").value;$("sort").value="set";sdir="asc";sdirUI()}
  setMgr(false);renderList();updTS()};
 document.addEventListener("click",function(e){if(!$("smenu").hidden&&!e.target.closest("#smenu"))closeSM()});
@@ -4111,17 +4134,17 @@ window.__nav={push:push,ev:function(){return ev},hc:function(){return hc},back:b
  function nm(a,c){return String(a.name).localeCompare(String(c.name),undefined,{sensitivity:"base",numeric:true})}
  function has(l){return cur&&l.ids.indexOf(cur.id)>-1}
  function lab(){var n=cur?lists.filter(has).length:0;b.innerHTML="Add to setlist"+(n?" ("+n+")":"")+" "+ic("chevron-down")}
- function build(keep){if(!cur){close();return}var top=m.scrollTop,fl=keep,on=lists.filter(has).sort(nm),off=lists.filter(function(l){return!has(l)}).sort(nm),h='<div class="hd">Setlists for “'+esc(cur.title)+'”</div><button class="btn" id="slmnew" type="button">+ New setlist</button>';
+ function build(keep){if(!cur){close();return}var top=m.scrollTop,fl=keep,all=lists.slice().sort(mgCmp),ac=all.filter(function(l){return!isArch(l)}),ar=all.filter(isArch),h='<div class="hd">Setlists for “'+esc(cur.title)+'”</div><button class="btn" id="slmnew" type="button">+ New setlist</button>';
   function row(l,c){return'<label class="'+(c?"on":"")+'"><input type="checkbox" data-l="'+esc(l.id)+'"'+(c?" checked":"")+"> "+esc(l.name)+"<small>"+l.ids.length+"</small></label>"}
   if(!lists.length)h+='<div class="hd">No setlists yet. Tap + New setlist.</div>';
-  on.forEach(function(l){h+=row(l,1)});if(on.length&&off.length)h+="<hr>";off.forEach(function(l){h+=row(l,0)});
+  ac.forEach(function(l){h+=row(l,has(l))});if(ar.length){h+=archBtn(ar.length,"sl-arch");if(archOpen)ar.forEach(function(l){h+=row(l,has(l))})}
   m.innerHTML=h;m.scrollTop=top;if(fl){var x=m.querySelector('input[data-l="'+fl+'"]');if(x)x.focus({preventScroll:true})}lab()}
  function open(){if(!cur)return;build();m.hidden=false;placeM(m,b);b.setAttribute("aria-expanded","true")}
  function close(){m.hidden=true;b.setAttribute("aria-expanded","false")}
  b.onclick=function(e){e.stopPropagation();if(m.hidden)open();else close()};
  m.addEventListener("change",function(e){var c=e.target;if(!c.dataset||!c.dataset.l||!cur)return;var l=lists.filter(function(x){return x.id==c.dataset.l})[0];if(!l)return;
   var i=l.ids.indexOf(cur.id);if(c.checked&&i<0)l.ids.push(cur.id);else if(!c.checked&&i>-1)l.ids.splice(i,1);save();build(l.id);renderList()});
- m.addEventListener("click",function(e){e.stopPropagation();if(!e.target.closest("#slmnew")||!cur)return;var sid=cur.id;ask("New setlist",{input:"",ok:"Create"}).then(function(n){if(!n||!n.trim()||!cur||cur.id!=sid)return;var l={id:"l"+Date.now(),name:n.trim(),ids:[sid]};lists.push(l);save();renderList();build(l.id);if(m.hidden){m.hidden=false;placeM(m,b);b.setAttribute("aria-expanded","true")}})});
+ m.addEventListener("click",function(e){e.stopPropagation();if(e.target.closest(".sl-arch")){setArch(!archOpen);build();return}if(!e.target.closest("#slmnew")||!cur)return;var sid=cur.id;ask("New setlist",{input:"",ok:"Create"}).then(function(n){if(!n||!n.trim()||!cur||cur.id!=sid)return;var l={id:"l"+Date.now(),name:n.trim(),ids:[sid]};lists.push(l);save();renderList();build(l.id);if(m.hidden){m.hidden=false;placeM(m,b);b.setAttribute("aria-expanded","true")}})});
  document.addEventListener("click",function(e){if(!m.hidden&&!e.target.closest("#slmenu")&&e.target!==b)close()});
  document.addEventListener("keydown",function(e){if(e.key=="Escape"&&!m.hidden){close();b.focus()}});
  var _rl=renderList;renderList=function(){_rl.apply(this,arguments);lab();if(!m.hidden&&cur&&m.dataset.sid!==cur.id){close()}};
@@ -4857,6 +4880,11 @@ body.editing #ed>#ebbox>textarea{height:60vh;height:60dvh;resize:vertical}}
 #pkp .spd .spb.on{border-color:var(--c);box-shadow:0 0 0 2px var(--c) inset}
 #pkp .spd .spclr{width:100%;margin-top:6px}
 #pkp .spd .spq button{width:calc(40px*var(--ui,1));height:calc(40px*var(--ui,1));min-width:0;padding:0}
+/* v3.327 archived folder and Play bar wrap */
+.mg-arch,.sm-arch,.sl-arch,.esl-arch{display:block;width:100%;text-align:left;min-height:calc(40px*var(--ui,1));padding:0 12px;margin:6px 0;border:1px dashed var(--line);border-radius:var(--r,10px);background:var(--ctl-bg,var(--panel));color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+#eslarch label{padding-left:12px}
+#pbar .pright{flex-wrap:wrap;justify-content:center;max-width:100%;min-width:0;row-gap:6px}
+#pbar .pright>*{min-width:0;max-width:100%}
 </style><script>
 /* v3.224 YouTube player and the song editor link box */
 (function(){var K="songtrak-ytwin",W=$("ytw"),F=null,op=false,oid=null,HH=32,RAT=9/16,S={x:null,y:null,w:280,v:100};
